@@ -6,3 +6,4 @@ answers.
 Used JavaScript to toggle open/close states.
 Added CSS transitions for smooth animation.
 Kept design simple and professional.
+Main branch update
